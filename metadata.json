@@ -1,0 +1,7 @@
+{
+  "name": "Pallapatti Local Directory",
+  "description": "A comprehensive local community directory and services app optimized for mobile WebView.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
